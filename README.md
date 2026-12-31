@@ -1,49 +1,19 @@
-# 🏥 MedTech Website  
-### UI & Database Implementation
+# CodeFlux
 
----
+An early trial of running the [Digital Wellness Platform](https://github.com/Ganath-Avinash/Wellness-platform-MedTech-) in Docker. **The finished version is in that repository.**
 
-## 📌 Project Overview
+The site itself is plain HTML, CSS and JavaScript with Firebase.
 
-This project is a **MedTech Website** developed for a friend.  
+| Folder | Contents |
+|---|---|
+| `frontend/` | The pages, and a Dockerfile that serves them |
+| `backend/` | A placeholder for Firebase tools. There is no server code |
+| `infra/` | A first Docker Compose file, not finished |
 
-It focuses on building a modern healthcare-oriented user interface along with a functional backend database system using Firebase.
+```bash
+cd frontend
+docker build -f dockerfile -t codeflux .
+docker run -p 8080:3000 codeflux     # http://localhost:8080
+```
 
-The website is designed to be responsive, user-friendly, and scalable.
-
----
-
-## 🚀 Key Features
-
-- 🔐 User data handling with Firebase  
-- 📊 Database integration for storing records  
-- ⚡ Interactive components using JavaScript   
-- 📱 Mobile-friendly layout  
-
----
-
-## 🛠️ Technologies Used
-
-- HTML5  
-- CSS3  
-- JavaScript  
-- React.js (for dynamic UI components)  
-- Firebase (Database & Backend Services)  
-
----
-
-## 🧠 What I Worked On
-
-- Designed the complete UI layout  
-- Implemented frontend functionality  
-- Integrated Firebase database  
-- Managed user data flow  
-- Structured components using React (where required)  
-- Ensured responsiveness and clean UX  
-
----
-
-## 🛠️ Just a base is made rest other is in other repository 
-
-- This is a trial repo for the project
-
+Made by [Ganath Avinash](https://github.com/Ganath-Avinash).
